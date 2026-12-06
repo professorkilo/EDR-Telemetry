@@ -1,5 +1,22 @@
 [
   {
+    "author": "github-actions[bot]",
+    "categories_affected": [],
+    "changed_score_bearing_files": [],
+    "changed_telemetry_cells": 0,
+    "created_at": "2026-07-26T06:21:19Z",
+    "draft": false,
+    "evidence_types": [],
+    "maintainer_reviewed": false,
+    "merged_at": null,
+    "pr_number": 1,
+    "public_url": "https://github.com/professorkilo/EDR-Telemetry/pull/1",
+    "score_delta": 0.0,
+    "state": "open",
+    "title": "Generate telemetry statistics",
+    "vendors_affected": []
+  },
+  {
     "author": "johnk3r",
     "categories_affected": [
       "Driver/Module Activity",
@@ -9,8 +26,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2023-04-19T16:05:50Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -49,8 +66,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 55,
-    "created_at": "2023-04-19T19:14:48Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -76,8 +93,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-04-20T11:33:08Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "screenshots"
     ],
@@ -94,25 +111,6 @@
   },
   {
     "author": "jdu2600",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2023-04-20T11:42:51Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 10,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/10",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Thread Creation category",
-    "vendors_affected": []
-  },
-  {
-    "author": "jdu2600",
     "categories_affected": [
       "Process Activity"
     ],
@@ -120,8 +118,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-04-20T11:55:25Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -150,8 +148,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 11,
-    "created_at": "2023-04-21T22:14:14Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -191,8 +189,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 54,
-    "created_at": "2023-04-21T22:58:47Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -216,8 +214,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-04-24T05:50:13Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -256,8 +254,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 54,
-    "created_at": "2023-04-25T07:07:42Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -275,23 +273,6 @@
     ]
   },
   {
-    "author": "nasbench",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2023-04-25T18:01:19Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2023-04-25T20:39:31Z",
-    "pr_number": 19,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/19",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Add Telemetry Generator Script & Config",
-    "vendors_affected": []
-  },
-  {
     "author": "NicolasSchn",
     "categories_affected": [
       "File Manipulation"
@@ -300,8 +281,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-04-26T09:15:20Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -341,8 +322,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 54,
-    "created_at": "2023-04-29T21:06:34Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -367,8 +348,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-05-04T08:15:11Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -384,25 +365,6 @@
     ]
   },
   {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2023-05-06T23:31:20Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2023-05-06T23:31:37Z",
-    "pr_number": 30,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/30",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Removing Agent tampering sub-category",
-    "vendors_affected": []
-  },
-  {
     "author": "xC0uNt3r7hr34t",
     "categories_affected": [
       "Device Operations"
@@ -411,8 +373,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-05-16T17:58:45Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -452,8 +414,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2023-05-18T20:52:44Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -480,8 +442,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2023-06-05T20:58:32Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -506,8 +468,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2023-06-16T05:52:02Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -534,8 +496,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2023-06-28T22:28:59Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -560,8 +522,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2023-12-07T10:05:37Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -586,8 +548,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2023-12-10T01:02:02Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -627,8 +589,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2023-12-11T06:39:16Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -668,8 +630,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2023-12-11T11:44:45Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -694,8 +656,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 4,
-    "created_at": "2024-01-09T20:02:01Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -734,8 +696,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2024-01-18T07:27:20Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -771,8 +733,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 37,
-    "created_at": "2024-02-01T12:34:09Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -789,42 +751,6 @@
     ]
   },
   {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-03-05T00:09:00Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 51,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/51",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem.json (#48)",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-03-05T00:36:07Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2024-03-05T00:38:44Z",
-    "pr_number": 52,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/52",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Revert branch",
-    "vendors_affected": []
-  },
-  {
     "author": "jdu2600",
     "categories_affected": [
       "Schedule Task Activity",
@@ -835,8 +761,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 9,
-    "created_at": "2024-03-12T05:29:36Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs"
     ],
@@ -852,95 +778,6 @@
     ]
   },
   {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-03-24T21:11:35Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2024-03-24T21:12:11Z",
-    "pr_number": 56,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/56",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Table emoji update: Optimized for Color Blind Users",
-    "vendors_affected": []
-  },
-  {
-    "author": "SolitudePy",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-04-02T18:26:41Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 57,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/57",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "added compare.py to compare EDRS",
-    "vendors_affected": []
-  },
-  {
-    "author": "jdu2600",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-04-04T02:34:17Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 58,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/58",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "update Elastic telemetry based on evidence in public rules repos",
-    "vendors_affected": []
-  },
-  {
-    "author": "inodee",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-05-22T11:21:54Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 60,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/60",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Update EDR_telem.json: adding Sophos",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-06-01T21:56:43Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2024-06-01T22:12:48Z",
-    "pr_number": 61,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/61",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "New script that contains an algorithm to score EDRs of this project",
-    "vendors_affected": []
-  },
-  {
     "author": "maximelb",
     "categories_affected": [
       "Device Operations",
@@ -954,8 +791,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 13,
-    "created_at": "2024-06-02T15:47:08Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -985,8 +822,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 12,
-    "created_at": "2024-06-11T18:40:31Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1026,8 +863,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2024-07-01T02:08:47Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1044,23 +881,6 @@
     ]
   },
   {
-    "author": "LuKePicci",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-07-02T16:58:46Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2024-07-03T23:17:08Z",
-    "pr_number": 67,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/67",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Simple but useful action to run compare.py on each commit",
-    "vendors_affected": []
-  },
-  {
     "author": "j91321",
     "categories_affected": [
       "Schedule Task Activity",
@@ -1070,8 +890,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2024-07-03T08:25:46Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -1106,8 +926,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 21,
-    "created_at": "2024-08-24T18:53:03Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1132,8 +952,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2024-09-05T13:03:36Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1165,8 +985,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 16,
-    "created_at": "2024-09-17T09:34:25Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "sanitized_logs",
@@ -1185,25 +1005,6 @@
   },
   {
     "author": "jdu2600",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-10-19T09:25:39Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 78,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/78",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Expand WMI Activity category to cover all WMI Activity",
-    "vendors_affected": []
-  },
-  {
-    "author": "jdu2600",
     "categories_affected": [
       "Process Activity"
     ],
@@ -1211,8 +1012,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 20,
-    "created_at": "2024-10-21T05:34:29Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1256,8 +1057,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2024-11-07T21:59:30Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1282,8 +1083,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2024-11-16T20:34:10Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -1322,8 +1123,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 107,
-    "created_at": "2024-11-17T03:38:37Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1350,8 +1151,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2024-11-25T03:04:41Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -1367,42 +1168,6 @@
     ]
   },
   {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-12-13T00:01:21Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 95,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/95",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR telemetry scoring ViaEventLogs scoring value and refine documentation",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2024-12-13T01:08:38Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2024-12-13T01:08:57Z",
-    "pr_number": 96,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/96",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Update EDR scores and enhance telemetry descriptions in README and compare.py",
-    "vendors_affected": []
-  },
-  {
     "author": "SecurityAura",
     "categories_affected": [
       "EDR SysOps"
@@ -1411,8 +1176,8 @@
       "EDR_telem.json"
     ],
     "changed_telemetry_cells": 6,
-    "created_at": "2024-12-14T01:17:08Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1458,8 +1223,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1254,
-    "created_at": "2024-12-17T05:51:41Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "telemetry_generator"
     ],
@@ -1501,8 +1266,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2024-12-17T18:53:58Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "screenshots"
     ],
@@ -1528,8 +1293,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 7,
-    "created_at": "2024-12-19T00:49:15Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -1556,8 +1321,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2024-12-20T16:05:36Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1583,8 +1348,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2024-12-23T13:34:49Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1610,8 +1375,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2024-12-26T18:31:13Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -1635,8 +1400,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-01-02T13:58:19Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1662,8 +1427,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2025-01-06T10:58:08Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -1691,8 +1456,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 5,
-    "created_at": "2025-01-15T16:31:18Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1732,8 +1497,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2025-02-01T22:25:33Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -1772,8 +1537,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 53,
-    "created_at": "2025-02-10T03:03:49Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -1799,8 +1564,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-02-11T18:15:21Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -1817,23 +1582,6 @@
     ]
   },
   {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-02-28T22:37:21Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2025-02-28T22:37:37Z",
-    "pr_number": 116,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/116",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Update pull request template for EDR Telemetry project",
-    "vendors_affected": []
-  },
-  {
     "author": "j91321",
     "categories_affected": [
       "BIT JOBS Activity",
@@ -1843,8 +1591,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2025-03-05T10:13:51Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -1872,8 +1620,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2025-04-02T03:07:46Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -1912,8 +1660,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 30,
-    "created_at": "2025-04-04T13:21:24Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -1932,23 +1680,6 @@
     ]
   },
   {
-    "author": "mrobertsonris",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-04-10T18:27:48Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2025-04-11T17:26:26Z",
-    "pr_number": 120,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/120",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Update README.md",
-    "vendors_affected": []
-  },
-  {
     "author": "jonade",
     "categories_affected": [
       "Device Operations",
@@ -1958,8 +1689,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2025-04-17T10:27:02Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -1986,8 +1717,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 20,
-    "created_at": "2025-07-12T09:46:19Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots",
@@ -2024,26 +1755,6 @@
     ]
   },
   {
-    "author": "bizone-edr",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_linux.json",
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-07-21T15:39:51Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 124,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/124",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Added BI.ZONE EDR support",
-    "vendors_affected": []
-  },
-  {
     "author": "Apsoft-tr",
     "categories_affected": [
       "BIT JOBS Activity",
@@ -2067,8 +1778,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 57,
-    "created_at": "2025-08-17T11:44:27Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2096,8 +1807,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2025-08-21T15:40:50Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2117,23 +1828,6 @@
   },
   {
     "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-08-25T16:33:56Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2025-08-25T16:34:05Z",
-    "pr_number": 128,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/128",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "feat: New gh workflow for updating the DB",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
     "categories_affected": [
       "Hash Algorithms"
     ],
@@ -2141,8 +1835,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 20,
-    "created_at": "2025-09-07T17:28:52Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -2185,8 +1879,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 20,
-    "created_at": "2025-09-07T18:10:55Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "screenshots"
     ],
@@ -2250,8 +1944,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 87,
-    "created_at": "2025-09-22T17:01:33Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2283,8 +1977,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 9,
-    "created_at": "2025-10-01T14:52:00Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2303,44 +1997,6 @@
     ]
   },
   {
-    "author": "Sreesanth-S",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-10-09T08:17:35Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 133,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/133",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Added RPC Event Logging",
-    "vendors_affected": []
-  },
-  {
-    "author": "Sree-Nivetha",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-10-09T15:44:28Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 134,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/134",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Added RCP Event Logging",
-    "vendors_affected": []
-  },
-  {
     "author": "tsale",
     "categories_affected": [
       "Network Activity",
@@ -2352,8 +2008,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 5,
-    "created_at": "2025-10-23T17:32:23Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -2377,8 +2033,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-10-23T17:50:25Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2407,8 +2063,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 5,
-    "created_at": "2025-11-06T21:44:49Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2435,8 +2091,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-11-10T16:02:31Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2463,8 +2119,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-11-10T16:17:19Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2506,8 +2162,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 57,
-    "created_at": "2025-11-16T08:07:44Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2534,8 +2190,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-11-19T23:42:34Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "sanitized_logs",
@@ -2561,8 +2217,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-11-27T01:02:43Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2589,8 +2245,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-11-27T01:42:45Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2617,8 +2273,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2025-11-27T02:19:31Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2654,8 +2310,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 17,
-    "created_at": "2025-11-28T18:10:42Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2694,8 +2350,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 30,
-    "created_at": "2025-12-09T15:14:59Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2712,25 +2368,6 @@
     "vendors_affected": [
       "cortex_xdr"
     ]
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_linux.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2025-12-12T03:16:14Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 149,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/149",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_linux.json - Uptycs Service Telemetry",
-    "vendors_affected": []
   },
   {
     "author": "oliviagallucci",
@@ -2756,8 +2393,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 464,
-    "created_at": "2025-12-16T23:51:34Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "telemetry_generator"
@@ -2801,8 +2438,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 30,
-    "created_at": "2025-12-28T19:45:24Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "sanitized_logs",
@@ -2828,8 +2465,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-07T18:03:11Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "screenshots",
       "telemetry_generator"
@@ -2854,8 +2491,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-12T12:45:48Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2882,8 +2519,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-16T03:53:47Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2910,8 +2547,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-20T05:26:46Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2938,8 +2575,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2026-01-20T05:38:06Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2967,8 +2604,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2026-01-20T09:17:51Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -2995,8 +2632,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-20T10:20:36Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3023,8 +2660,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2026-01-20T10:35:41Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3051,8 +2688,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-20T10:46:31Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3079,8 +2716,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-01-20T10:52:43Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3107,8 +2744,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-02-03T10:37:36Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3135,8 +2772,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-02-03T10:50:47Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3163,8 +2800,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 22,
-    "created_at": "2026-02-03T10:57:45Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3212,8 +2849,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2026-03-14T02:46:48Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3232,25 +2869,6 @@
     ]
   },
   {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_linux.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-03-14T02:56:43Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 166,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/166",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_linux.json - Uptycs Service Telemetry",
-    "vendors_affected": []
-  },
-  {
     "author": "DefSecSentinel",
     "categories_affected": [
       "Code Signing & Trust Activity",
@@ -3263,8 +2881,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 5,
-    "created_at": "2026-03-30T15:55:14Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "sanitized_logs",
@@ -3290,8 +2908,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 8,
-    "created_at": "2026-03-30T17:53:20Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs"
     ],
@@ -3312,158 +2930,6 @@
       "phorion",
       "qualys"
     ]
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T03:13:50Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 172,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/172",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - File Activity",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T03:45:20Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 173,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/173",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - User & Session Activity",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T05:18:17Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 174,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/174",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - Process Activity",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T05:27:45Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 175,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/175",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - Network Activity",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T05:36:14Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 176,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/176",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - System Extension & Driver",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T05:49:43Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 177,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/177",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - Code Signing & Trust",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T05:57:28Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 178,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/178",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - Remaining Categories (Placeholder)",
-    "vendors_affected": []
-  },
-  {
-    "author": "joshlemon",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-02T06:34:07Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 179,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/179",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update EDR_telem_mac.json - Uptycs - File Metadata",
-    "vendors_affected": []
   },
   {
     "author": "tsale",
@@ -3501,8 +2967,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 115,
-    "created_at": "2026-04-24T19:50:08Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3520,272 +2986,6 @@
     ]
   },
   {
-    "author": "MyPeaches",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-04-30T12:39:43Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 181,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/181",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "TrendAI - Telemetry updates verified via XDR Search pipeline",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T10:23:14Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 182,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/182",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS File Open/Access",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T10:29:13Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 183,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/183",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Process Access",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T10:37:23Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 184,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/184",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Raw Device Access",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T10:42:32Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 185,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/185",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Process Injection Or Tampering",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T10:47:17Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 186,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/186",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Agent Start",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T10:50:50Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 187,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/187",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Agent Stop",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:00:24Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 188,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/188",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Screen Locked",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:05:40Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 189,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/189",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Screen Unlocked",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:13:59Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 190,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/190",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot macOS Logon Failed",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:20:43Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 191,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/191",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot Windows USB Device Mount",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:25:26Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 192,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/192",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot Windows USB Device Unmount",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:46:32Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 193,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/193",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot Windows Group Policy Modification",
-    "vendors_affected": []
-  },
-  {
-    "author": "husnuoner",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-05-13T11:52:56Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 194,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/194",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "C-Prot Windows Volume Shadow Copy Deletion",
-    "vendors_affected": []
-  },
-  {
     "author": "tsale",
     "categories_affected": [
       "Access Activity",
@@ -3797,8 +2997,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 7,
-    "created_at": "2026-05-13T19:05:46Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3826,8 +3026,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2026-05-13T19:05:48Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3869,8 +3069,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 58,
-    "created_at": "2026-05-13T19:18:56Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3900,8 +3100,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 4,
-    "created_at": "2026-05-18T14:15:06Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3929,8 +3129,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 60,
-    "created_at": "2026-05-18T15:20:13Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -3972,8 +3172,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2026-06-02T09:41:39Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "screenshots",
       "telemetry_generator"
@@ -3998,8 +3198,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-06-12T12:13:15Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4028,8 +3228,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 3,
-    "created_at": "2026-06-12T12:50:35Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4056,8 +3256,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2026-06-12T13:21:20Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4085,8 +3285,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 6,
-    "created_at": "2026-06-15T08:15:22Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4115,8 +3315,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 4,
-    "created_at": "2026-06-19T13:28:00Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4135,25 +3335,6 @@
     ]
   },
   {
-    "author": "shine0614",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-06-22T09:06:16Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 206,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/206",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "ASUS AI EDR Windows telemetry",
-    "vendors_affected": []
-  },
-  {
     "author": "husnuoner",
     "categories_affected": [
       "Code Signing & Trust Activity",
@@ -4164,8 +3345,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 6,
-    "created_at": "2026-06-22T12:36:58Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -4190,8 +3371,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-06-23T12:00:08Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "sanitized_logs",
       "screenshots"
@@ -4208,80 +3389,6 @@
     ]
   },
   {
-    "author": "malwr4n6",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-07-05T16:55:58Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 209,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/209",
-    "score_delta": 0.0,
-    "state": "closed",
-    "title": "Update Cortex XDR telemetry for macOS Network and Trust features",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-07-07T17:30:19Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2026-07-07T17:30:34Z",
-    "pr_number": 210,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/210",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Generate telemetry statistics",
-    "vendors_affected": []
-  },
-  {
-    "author": "malwr4n6",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-07-08T12:49:29Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 211,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/211",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Add Cortex XDR macOS telemetry mappings \u2014 47 sub-categories",
-    "vendors_affected": []
-  },
-  {
-    "author": "malwr4n6",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-07-09T12:49:46Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 212,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/212",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Update Cortex XDR Windows telemetry mappings \u2014 13 sub-categories upgraded",
-    "vendors_affected": []
-  },
-  {
     "author": "joshlemon",
     "categories_affected": [
       "File Metadata"
@@ -4290,8 +3397,8 @@
       "EDR_telem_linux.json"
     ],
     "changed_telemetry_cells": 2,
-    "created_at": "2026-07-30T06:59:15Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4310,25 +3417,6 @@
     ]
   },
   {
-    "author": "prakashkamalakannan1104",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-07-30T12:08:58Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 214,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/214",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Add Acronis EDR (Acronis Cyber Protect Cloud) \u2014 Windows telemetry",
-    "vendors_affected": []
-  },
-  {
     "author": "AsuNa-jp",
     "categories_affected": [
       "Schedule Task Activity",
@@ -4339,8 +3427,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 4,
-    "created_at": "2026-08-12T05:20:32Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "official_documentation",
       "private_documentation",
@@ -4357,23 +3445,6 @@
     "vendors_affected": [
       "elastic"
     ]
-  },
-  {
-    "author": "github-actions[bot]",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-08-12T07:33:59Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 217,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/217",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Generate telemetry statistics",
-    "vendors_affected": []
   },
   {
     "author": "thiboog",
@@ -4396,8 +3467,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 30,
-    "created_at": "2026-09-10T14:20:55Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "screenshots",
       "telemetry_generator"
@@ -4415,40 +3486,6 @@
   },
   {
     "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-09-23T06:28:06Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2026-09-23T06:28:54Z",
-    "pr_number": 219,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/219",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Refactor telemetry generation to use self-contained scripts",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-09-28T05:14:50Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2026-09-28T05:48:35Z",
-    "pr_number": 220,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/220",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Fix Windows driver load/unload generation and add Driver Modification coverage",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
     "categories_affected": [
       "EDR SysOps"
     ],
@@ -4456,8 +3493,8 @@
       "EDR_telem_macOS.json"
     ],
     "changed_telemetry_cells": 1,
-    "created_at": "2026-10-30T23:24:13Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -4471,25 +3508,6 @@
     "vendors_affected": [
       "sentinelone"
     ]
-  },
-  {
-    "author": "thiboog",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-11-01T09:52:05Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 222,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/222",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "SentinelOne macOS: sudo underlying event, opt-in events as Via EnablingTelemetry",
-    "vendors_affected": []
   },
   {
     "author": "tsale",
@@ -4515,8 +3533,8 @@
       "EDR_telem_windows.json"
     ],
     "changed_telemetry_cells": 57,
-    "created_at": "2026-11-12T06:19:52Z",
-    "draft": false,
+    "created_at": null,
+    "draft": null,
     "evidence_types": [
       "unknown"
     ],
@@ -4530,98 +3548,5 @@
     "vendors_affected": [
       "sophos"
     ]
-  },
-  {
-    "author": "choukrad",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_linux.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-11-16T09:17:40Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 224,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/224",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Add Oysa Linux telemetry column",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-11-25T20:40:24Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2026-11-25T20:56:47Z",
-    "pr_number": 226,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/226",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Audit Windows Win32 API telemetry coverage",
-    "vendors_affected": []
-  },
-  {
-    "author": "thiboog",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_windows.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-11-26T13:32:11Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": null,
-    "pr_number": 227,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/227",
-    "score_delta": 0.0,
-    "state": "open",
-    "title": "Add JA4 sub-category (Hash Algorithms) and SentinelOne Windows coverage",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [
-      "EDR_telem_macOS.json"
-    ],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-11-28T04:38:18Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2026-11-28T05:15:37Z",
-    "pr_number": 228,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/228",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Fix bogus macOS stray-column vendor in telemetry statistics",
-    "vendors_affected": []
-  },
-  {
-    "author": "tsale",
-    "categories_affected": [],
-    "changed_score_bearing_files": [],
-    "changed_telemetry_cells": 0,
-    "created_at": "2026-11-28T05:16:01Z",
-    "draft": false,
-    "evidence_types": [],
-    "maintainer_reviewed": false,
-    "merged_at": "2026-11-28T05:17:07Z",
-    "pr_number": 229,
-    "public_url": "https://github.com/tsale/EDR-Telemetry/pull/229",
-    "score_delta": 0.0,
-    "state": "merged",
-    "title": "Remove accidentally committed __pycache__ files",
-    "vendors_affected": []
   }
 ]
